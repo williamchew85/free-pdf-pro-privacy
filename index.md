@@ -1,13 +1,13 @@
 ---
 layout: default
-title: Free PDF Pro privacy policy
+title: PDF Pro privacy policy
 ---
 
-# Privacy policy: Free PDF Pro (Android)
+# Privacy policy: PDF Pro (Android)
 
 Effective date: 2026-11-30
 
-This policy covers the Android app Free PDF Pro (package `io.github.williamchew85.pagewise`), published on Google Play by William Chew. Contact: [williamchew85@gmail.com](mailto:williamchew85@gmail.com).
+This policy covers the Android app PDF Pro (package `io.github.williamchew85.pagewise`), published on Google Play by William Chew. Contact: [williamchew85@gmail.com](mailto:williamchew85@gmail.com).
 
 ## The short version
 
@@ -76,7 +76,7 @@ The app is not directed at children under 13, and we do not knowingly collect in
 - Turn off personalised ads in Settings › Personalised ads.
 - Reset or delete your advertising ID in Android settings.
 - Buy Premium to remove ads and the ad SDK entirely.
-- Delete everything the app stored by uninstalling it, or with Android Settings › Apps › Free PDF Pro › Storage › Clear storage.
+- Delete everything the app stored by uninstalling it, or with Android Settings › Apps › PDF Pro › Storage › Clear storage.
 
 ## Data security
 
