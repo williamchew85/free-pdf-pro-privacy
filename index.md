@@ -7,7 +7,7 @@ title: PDF Pro privacy policy
 
 Effective date: 2026-11-30
 
-This policy covers the Android app PDF Pro (package `io.github.williamchew85.pagewise`), published on Google Play by William Chew. Contact: [williamchew85@gmail.com](mailto:williamchew85@gmail.com).
+This policy covers the Android app PDF Pro (package `io.github.williamchew85.pdfpro`), published on Google Play by William Chew. Contact: [williamchew85@gmail.com](mailto:williamchew85@gmail.com).
 
 ## The short version
 
